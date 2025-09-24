@@ -1,0 +1,47 @@
+body{
+    margin:20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+
+
+}
+
+.profile{
+    width:150px;
+    }
+
+.card{
+    padding: 50px;
+    display: flex;
+    justify-content: space-around;
+    width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+
+    background-color: #dedbd2;
+    color:rgb(22, 22, 22);
+    border: 2px solid #4a5759;
+    border-radius: 20px;
+
+    
+}
+
+.bluedot{
+    border:1px dotted rgb(136, 136, 250);
+}
+
+.red-circle{
+    display:flex; 
+    justify-self: center;
+    height:20px;
+    width:20px;
+    background: #f35b04;
+    border-radius: 100%;
+    margin:80px 140px 80px 140px;
+}
+
+.content{
+    padding-left: 10%;
+
+}
